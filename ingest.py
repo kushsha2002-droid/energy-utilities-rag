@@ -1,4 +1,4 @@
-"""Step 1: Read PDFs from ./docs, split into chunks, embed them, and store in a local vector database."""
+"""Index page-level PDF text and embeddings in a persistent vector database."""
 from pathlib import Path
 
 from langchain_chroma import Chroma
