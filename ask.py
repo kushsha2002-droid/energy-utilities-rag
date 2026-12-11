@@ -1,4 +1,4 @@
-"""Step 2: Ask questions. Finds the most relevant chunks, sends them to Claude, prints the answer with sources."""
+"""Retrieve document context and generate answers with retrieved source references."""
 import os
 
 from dotenv import load_dotenv
